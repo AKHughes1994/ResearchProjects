@@ -1,0 +1,22 @@
+# The full-observation values of the snapshot epochs, from the same pipeline as their snapshots.
+# Snapshot pipeline (MeerKAT L-band): Stokes I and V of a constant field (check) source near the target, for the flux-scale stability, fitted in images of each time
+# step and of the full observation. Flux densities in mJy.
+# Errors to 2 significant figures, values to the same decimal place.
+#
+# Columns:
+#   epoch            snapshot epoch letter (A, B, C)
+#   epoch_code       observation identifier
+#   t_mid_utc        central time (UTC, ISOT)
+#   mjd_mid          the same as MJD (UTC)
+#   duration_s       observation length (s)
+#   I_mJy            Stokes I flux density (mJy)
+#   I_err_mJy        its 1 sigma error (mJy)
+#   V_mJy            Stokes V flux density (mJy; measured at the Stokes I position, signed)
+#   V_err_mJy        its 1 sigma error (mJy)
+#   V_I_pct          circular polarisation fraction V/I (%); nan where Stokes I is not detected
+#   V_I_err_pct      its 1 sigma error (%), propagated from the V and I errors
+#   I_detected       1 = Stokes I detected (I / err >= 3), 0 = not detected
+epoch,epoch_code,t_mid_utc,mjd_mid,duration_s,I_mJy,I_err_mJy,V_mJy,V_err_mJy,V_I_pct,V_I_err_pct,I_detected
+A,1698492680,2023-10-28T12:30:14.280202,60245.520999,888,14.099,0.038,-0.006,0.019,-0.04,0.13,1
+B,1734161776,2024-12-14T08:41:37.154805,60658.362236,888,12.378,0.065,-0.032,0.021,-0.26,0.17,1
+C,1738383070,2025-02-01T04:55:50.876721,60707.205450,888,13.217,0.066,-0.012,0.023,-0.09,0.18,1

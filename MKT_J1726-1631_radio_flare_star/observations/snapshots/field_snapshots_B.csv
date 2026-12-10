@@ -1,0 +1,30 @@
+# Epoch B (observation 1734161776): one row per snapshot.
+# Snapshot pipeline (MeerKAT L-band): Stokes I and V of a constant field (check) source near the target, for the flux-scale stability, fitted in images of each time
+# step and of the full observation. Flux densities in mJy.
+# Errors to 2 significant figures, values to the same decimal place.
+#
+# Columns:
+#   snapshot         snapshot index (time step), as in spectra/spectra_<epoch>_snapshots.csv
+#   t_mid_utc        central time (UTC, ISOT)
+#   mjd_mid          the same as MJD (UTC)
+#   I_mJy            Stokes I flux density (mJy)
+#   I_err_mJy        its 1 sigma error (mJy)
+#   V_mJy            Stokes V flux density (mJy; measured at the Stokes I position, signed)
+#   V_err_mJy        its 1 sigma error (mJy)
+#   V_I_pct          circular polarisation fraction V/I (%); nan where Stokes I is not detected
+#   V_I_err_pct      its 1 sigma error (%), propagated from the V and I errors
+#   I_detected       1 = Stokes I detected (I / err >= 3), 0 = not detected
+snapshot,t_mid_utc,mjd_mid,I_mJy,I_err_mJy,V_mJy,V_err_mJy,V_I_pct,V_I_err_pct,I_detected
+0,2024-12-14T08:34:45.300000,60658.3574688,12.09,0.12,-0.103,0.090,-0.85,0.74,1
+1,2024-12-14T08:35:49.300000,60658.3582095,12.32,0.12,-0.027,0.091,-0.22,0.74,1
+2,2024-12-14T08:36:53.100000,60658.3589479,12.91,0.11,0.045,0.093,0.35,0.72,1
+3,2024-12-14T08:37:57.200000,60658.3596898,11.38,0.13,0.003,0.097,0.03,0.85,1
+4,2024-12-14T08:39:01.199999,60658.3604306,12.67,0.13,-0.080,0.095,-0.63,0.75,1
+5,2024-12-14T08:40:05.200000,60658.3611713,13.06,0.13,0.097,0.094,0.74,0.72,1
+6,2024-12-14T08:41:09,60658.3619097,13.16,0.12,-0.023,0.085,-0.17,0.65,1
+7,2024-12-14T08:42:13.100000,60658.3626516,11.74,0.12,-0.168,0.089,-1.43,0.76,1
+8,2024-12-14T08:43:17.100000,60658.3633924,12.36,0.12,0.20,0.10,1.61,0.81,1
+9,2024-12-14T08:44:21,60658.3641319,12.50,0.13,0.026,0.098,0.21,0.79,1
+10,2024-12-14T08:45:25,60658.3648727,11.24,0.13,-0.062,0.093,-0.55,0.83,1
+11,2024-12-14T08:46:29,60658.3656134,12.33,0.12,-0.05,0.10,-0.43,0.83,1
+12,2024-12-14T08:47:33,60658.3663542,11.74,0.11,0.08,0.10,0.69,0.87,1
